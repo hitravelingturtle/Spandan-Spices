@@ -1,0 +1,10 @@
+# Firebase & build artifacts
+.firebase/
+firebase-debug.log
+firebase-debug.*.log
+.firebaserc.local
+node_modules/
+
+# OS junk
+.DS_Store
+Thumbs.db
